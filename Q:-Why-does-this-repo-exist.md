@@ -1,0 +1,1 @@
+A: There exists some [undesirable behavior upstream in typescript-json-schema, the fix for which is stuck in pull request limbo eternally](https://github.com/YousefED/typescript-json-schema/pull/436).
